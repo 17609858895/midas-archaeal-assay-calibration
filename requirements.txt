@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-learn==1.5.1
+threadpoolctl==3.5.0
+requests==2.32.3
+catboost==1.2.10
+lightgbm==4.6.0
+xgboost==3.2.0
